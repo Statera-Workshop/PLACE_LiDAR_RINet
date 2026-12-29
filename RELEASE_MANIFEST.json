@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pc_rinet_model.pth",
+      "run": "pc_rinet",
+      "sha256": "19d7b0e8976abbc9fecb179fc0ef6920fafd68fd217612229d5ebbbf636678a2",
+      "mb": 1.7
+    }
+  ]
+}
