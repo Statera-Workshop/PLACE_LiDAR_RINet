@@ -1,0 +1,32 @@
+{
+  "model": "pc_rinet_s781",
+  "group": "PLACE",
+  "stage": "S-train",
+  "metric": "recall_at_1",
+  "value": 0.9350000023841858,
+  "baseline": 0.8700000047683716,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.92
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 03:45:20",
+  "extra": {
+    "database": 600,
+    "data": "KITTI Object, synthetic revisit",
+    "seed": 781,
+    "params": 426369,
+    "light_reimplementation": true,
+    "recall5": 1.0,
+    "simple_reference_recall1": 0.8700000047683716,
+    "train_min": 1.4,
+    "peak_vram_gb": 0.06,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.13506352385133505,
+  "last10_loss": 0.020481884996406734,
+  "steps": 5000,
+  "gpu_h": 0.023,
+  "end": "2026-12-30 03:46:44"
+}
